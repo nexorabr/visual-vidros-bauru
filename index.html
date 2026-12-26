@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Visual Vidros Bauru | Vidraçaria em Bauru</title>
+<meta name="description" content="Fechamento de sacada, box de banheiro, cobertura e portas de vidro em Bauru. Peça seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#09162b;--cobalto:#1f4fc4;--ouro:#f0b33a;--papel:#eef1f5;--texto:#0f1a2e;--cinza:#4a5668}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;color:var(--texto);background:var(--papel);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Unbounded',sans-serif;line-height:1.08;letter-spacing:-.01em}
+.rot{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--ouro);color:var(--tinta);font-weight:700;text-decoration:none;border:2px solid var(--ouro);border-radius:4px;font-size:16px}
+.btn.v{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--tinta);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
+.logo{font-family:'Unbounded';font-weight:800;font-size:15px;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--ouro)}
+.bar .btn{min-height:42px;padding:0 18px;font-size:14px}
+/* topo */
+.top{background:var(--tinta);color:#fff;position:relative}
+.top .w{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.top .txt{padding:44px 0 36px}
+.top h1{font-size:clamp(30px,8.2vw,66px);font-weight:800;margin:14px 0 18px}
+.top h1 em{font-style:normal;color:var(--ouro)}
+.top p.l{font-size:18px;color:#c9d3e6;max-width:46ch}
+.top .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.top .foto{margin:0 -20px}
+.top .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sel{display:flex;gap:10px;align-items:center;margin-top:24px;font-size:15px;color:#c9d3e6}
+.sel strong{font-family:'Unbounded';font-size:26px;color:var(--ouro)}
+@media(min-width:900px){
+ .top .w{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}
+ .top .txt{padding:90px 40px 90px 0;align-self:center}
+ .top .foto{margin:0 calc(50% - 50vw) 0 0;position:relative}
+ .top .foto img{height:100%;aspect-ratio:auto;min-height:620px}
+}
+.faixa{background:var(--ouro);color:var(--tinta)}
+.faixa .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.faixa div{padding:22px 0;font-weight:600;line-height:1.3;font-size:15px}
+.faixa div:nth-child(odd){padding-right:14px;border-right:2px solid rgba(9,22,43,.2)}
+.faixa div:nth-child(even){padding-left:18px}
+.faixa b{display:block;font-family:'Unbounded';font-size:30px;font-weight:800}
+@media(min-width:900px){.faixa .w{grid-template-columns:repeat(4,1fr)}.faixa div{padding:26px 22px!important;border-right:2px solid rgba(9,22,43,.2)!important;border-left:0!important}.faixa div:first-child{padding-left:0!important}.faixa div:last-child{border-right:0!important}}
+/* secoes */
+section{padding:72px 0}
+.cab{margin-bottom:40px;max-width:60ch}
+.cab h2{font-size:clamp(26px,6vw,44px);font-weight:800;margin-top:10px}
+.cab p{margin-top:14px;color:var(--cinza)}
+.cab .rot{color:var(--cobalto)}
+/* servicos */
+.srv{display:grid;gap:22px;margin-bottom:56px;align-items:center}
+.srv .pic img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:4px}
+.srv h3{font-size:clamp(22px,5vw,32px);font-weight:700;margin:8px 0 12px}
+.srv .n{font-family:'Unbounded';font-size:13px;color:var(--cobalto);font-weight:700}
+.srv p{color:var(--cinza);max-width:44ch}
+.srv a.l{display:inline-block;margin-top:16px;font-weight:700;color:var(--cobalto);text-decoration:none;border-bottom:2px solid var(--ouro);padding-bottom:2px;min-height:24px}
+@media(min-width:900px){.srv{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px}.srv:nth-child(even) .fw{order:2}.srv .pic img{aspect-ratio:4/3}}
+/* galeria */
+.gal{background:var(--tinta);color:#fff}
+.gal .cab p{color:#b7c3da}.gal .cab .rot{color:var(--ouro)}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grade .pic img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.grade .pic:nth-child(1) img,.grade .pic:nth-child(4) img{aspect-ratio:3/4.4}
+.grade .pic:nth-child(3) img{aspect-ratio:1/1}
+.grade .pic:nth-child(6) img{aspect-ratio:1/1}
+@media(min-width:900px){.grade{grid-template-columns:repeat(3,1fr);gap:16px}.grade .pic img{aspect-ratio:1/1!important}.grade .pic:nth-child(2) img,.grade .pic:nth-child(5) img{aspect-ratio:1/1.2!important}}
+/* passos */
+.passos{display:grid;gap:0;counter-reset:p}
+.passo{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:28px 0;border-top:2px solid var(--tinta)}
+.passo:last-child{border-bottom:2px solid var(--tinta)}
+.passo b{font-family:'Unbounded';font-size:48px;line-height:1;color:var(--cobalto);font-weight:800}
+.passo h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.passo p{color:var(--cinza)}
+@media(min-width:900px){.passos{grid-template-columns:repeat(3,1fr);gap:28px}.passo{grid-template-columns:1fr;border-top:4px solid var(--cobalto);border-bottom:0!important}}
+/* frase */
+.frase{background:var(--cobalto);color:#fff;padding:84px 0}
+.frase p{font-family:'Unbounded';font-weight:700;font-size:clamp(24px,5.6vw,46px);line-height:1.2;max-width:22ch}
+.frase p span{color:var(--ouro)}
+/* avaliacoes */
+.avs{display:grid;gap:18px}
+.av{background:#fff;padding:28px;border-top:5px solid var(--ouro);border-radius:2px}
+.av .e{color:#d98f00;letter-spacing:3px;font-size:18px}
+.av p{margin:12px 0 18px;font-size:18px}
+.av small{font-weight:700;color:var(--cinza)}
+@media(min-width:900px){.avs{grid-template-columns:repeat(3,1fr)}}
+/* pedido */
+.ped{background:var(--tinta);color:#fff}
+.ped .cab p{color:#b7c3da}.ped .cab .rot{color:var(--ouro)}
+form[data-pedido]{background:#fff;color:var(--texto);padding:28px;border-radius:4px;max-width:720px}
+fieldset{border:0;margin-bottom:20px}
+legend{font-weight:700;margin-bottom:12px;font-size:18px}
+fieldset label{display:flex;align-items:center;padding:12px 16px;margin-bottom:8px;border:2px solid #cfd6e2;border-radius:4px;font-weight:500;background:#fff;color:var(--texto)}
+form label:has(input[type=checkbox]:checked){background:var(--cobalto);border-color:var(--cobalto);color:#fff}
+form label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+form>label[for]{display:block;font-weight:700;margin-bottom:8px}
+form input[type=text]{border:2px solid #cfd6e2;border-radius:4px;padding:0 14px;font:inherit;margin-bottom:18px}
+[data-msg]{background:var(--papel);padding:14px 16px;border-radius:4px;font-size:15px;color:var(--cinza);margin-bottom:18px}
+form .btn{width:100%}
+/* duvidas */
+.duv details{border-top:2px solid var(--tinta);padding:4px 0}
+.duv details:last-child{border-bottom:2px solid var(--tinta)}
+.duv summary{font-weight:700;font-size:18px;padding:12px 0}
+.duv details p{padding:0 0 18px;color:var(--cinza);max-width:60ch}
+/* horario */
+.hor{background:#fff}
+.hor .w{display:grid;gap:36px}
+.hor ul{list-style:none}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #d5dbe6}
+.hor li b{font-weight:600}
+.hor .end{font-size:20px;font-weight:600;line-height:1.4}
+.hor .end small{display:block;margin-top:14px;font-size:16px;color:var(--cinza);font-weight:400}
+@media(min-width:900px){.hor .w{grid-template-columns:1fr 1fr;gap:80px}}
+footer{background:var(--tinta);color:#9fb0cc;padding:34px 0 120px;font-size:14px}
+footer b{color:#fff}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s;display:flex}
+.fixo.on{transform:none}
+.fixo .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:300px}}
+</style>
+</head>
+<body>
+<header class="bar">
+ <div class="w">
+  <a class="logo" href="#">VISUAL <b>VIDROS</b></a>
+  <a class="btn" data-btn data-botao-topo href="https://wa.me/5514998988028?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Orçamento</a>
+ </div>
+</header>
+
+<div class="top">
+ <div class="w">
+  <div class="txt">
+   <span class="rot" data-abre="0" style="color:var(--ouro)">Vidraçaria em Bauru</span>
+   <h1 data-abre="1">Vidro sob medida, <em>instalado</em> na sua casa.</h1>
+   <p class="l" data-abre="2">Fechamento de sacada, box de banheiro, cobertura e portas de vidro em Bauru. Peça seu orçamento direto no WhatsApp.</p>
+   <div class="acoes" data-abre="3" data-cta-topo>
+    <a class="btn" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+    <a class="btn v" data-btn href="#trabalhos">Ver trabalhos feitos</a>
+   </div>
+   <div class="sel" data-abre="4"><strong>4,9</strong><span>nota no Google, com 43 avaliações de clientes</span></div>
+  </div>
+  <div class="foto" data-abre="2"><img src="img/hero.jpg" alt="Fechamento de sacada em vidro com vista para Bauru" width="1200" height="900"></div>
+ </div>
+</div>
+
+<div class="faixa">
+ <div class="w">
+  <div><b>4,9</b>nota no Google</div>
+  <div><b>43</b>avaliações reais</div>
+  <div><b>Bauru</b>atendimento na cidade</div>
+  <div><b>WhatsApp</b>orçamento pela conversa</div>
+ </div>
+</div>
+
+<section id="servicos">
+ <div class="w">
+  <div class="cab"><span class="rot">O que fazemos</span><h2>Vidro para cada canto da casa</h2><p>Toque no serviço que você precisa e peça o orçamento já com a mensagem pronta.</p></div>
+
+  <article class="srv">
+   <div class="fw" data-entra="foto"><div class="pic"><img src="img/sacada.jpg" alt="Sacada fechada com vidro" width="1200" height="900" loading="lazy"></div></div>
+   <div><span class="n">01</span><h3>Fechamento de sacada</h3><p>Vidro de ponta a ponta na varanda, com vista livre e a sacada aproveitada o ano todo.</p><a class="l" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20quero%20um%20or%C3%A7amento%20de%20fechamento%20de%20sacada" target="_blank" rel="noopener">Orçar fechamento de sacada</a></div>
+  </article>
+
+  <article class="srv">
+   <div class="fw" data-entra="foto"><div class="pic"><img src="img/box.jpg" alt="Box de vidro com perfil preto" width="1200" height="1200" loading="lazy"></div></div>
+   <div><span class="n">02</span><h3>Box de banheiro</h3><p>Box de vidro com perfil preto, instalado com acabamento limpo. Os clientes elogiam o acabamento.</p><a class="l" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro" target="_blank" rel="noopener">Orçar box de banheiro</a></div>
+  </article>
+
+  <article class="srv">
+   <div class="fw" data-entra="foto"><div class="pic"><img src="img/cobertura.jpg" alt="Cobertura de vidro com estrutura preta" width="1200" height="960" loading="lazy"></div></div>
+   <div><span class="n">03</span><h3>Cobertura de vidro</h3><p>Cobertura em vidro com estrutura metálica preta para entradas e áreas externas.</p><a class="l" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20quero%20um%20or%C3%A7amento%20de%20cobertura%20de%20vidro" target="_blank" rel="noopener">Orçar cobertura de vidro</a></div>
+  </article>
+
+  <article class="srv">
+   <div class="fw" data-entra="foto"><div class="pic"><img src="img/portas.jpg" alt="Portas e fechamento de vidro em esquina" width="1200" height="1080" loading="lazy"></div></div>
+   <div><span class="n">04</span><h3>Portas e fechamentos de vidro</h3><p>Portas e painéis de vidro para casas, varandas e pontos comerciais.</p><a class="l" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20quero%20um%20or%C3%A7amento%20de%20portas%20de%20vidro" target="_blank" rel="noopener">Orçar portas de vidro</a></div>
+  </article>
+
+  <article class="srv">
+   <div class="fw" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Fachada de vidro de loja" width="1200" height="960" loading="lazy"></div></div>
+   <div><span class="n">05</span><h3>Fachadas e vitrines</h3><p>Vidro de fachada para lojas e escritórios, deixando o interior à vista de quem passa.</p><a class="l" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20quero%20um%20or%C3%A7amento%20de%20fachada%20de%20vidro" target="_blank" rel="noopener">Orçar fachada de vidro</a></div>
+  </article>
+ </div>
+</section>
+
+<section class="gal" id="trabalhos">
+ <div class="w">
+  <div class="cab"><span class="rot">Trabalhos feitos</span><h2>Obras da Visual Vidros</h2><p>Sacadas, box, cobertura e fachadas já instaladas.</p></div>
+  <div class="grade">
+   <div class="pic"><img src="img/g1.jpg" alt="Sacada com vista para a cidade" width="660" height="990" loading="lazy"></div>
+   <div class="pic"><img src="img/g2.jpg" alt="Canto de sacada em vidro" width="720" height="960" loading="lazy"></div>
+   <div class="pic"><img src="img/g3.jpg" alt="Painéis de vidro e esquadria preta" width="1200" height="600" loading="lazy"></div>
+   <div class="pic"><img src="img/g4.jpg" alt="Box de vidro no banheiro" width="1200" height="1300" loading="lazy"></div>
+   <div class="pic"><img src="img/g5.jpg" alt="Fechamento de vidro em esquina" width="780" height="900" loading="lazy"></div>
+   <div class="pic"><img src="img/g6.jpg" alt="Interior de loja visto pela fachada de vidro" width="1120" height="880" loading="lazy"></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <div class="cab"><span class="rot">Como funciona</span><h2>Do pedido ao vidro instalado</h2></div>
+  <div class="passos">
+   <div class="passo"><b>1</b><div><h3>Chame no WhatsApp</h3><p>Diga o que você precisa e mande uma foto do local, se puder.</p></div></div>
+   <div class="passo"><b>2</b><div><h3>Receba o orçamento</h3><p>A equipe responde com o orçamento do serviço pedido.</p></div></div>
+   <div class="passo"><b>3</b><div><h3>Instalação</h3><p>Medição e instalação do vidro no seu endereço.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<div class="frase"><div class="w"><p data-palavras>Atendimento atencioso, serviço limpo e <span>vidro bem instalado.</span></p></div></div>
+
+<section>
+ <div class="w">
+  <div class="cab"><span class="rot">Avaliações</span><h2>O que clientes dizem no Google</h2></div>
+  <div class="avs">
+   <div class="av" data-entra="sobe"><div class="e">★★★★★</div><p>“Serviço de qualidade, ficou tudo muito bonito e limpo, os prestadores de serviço muito educados e respeitadores. Cumpre o prazo.”</p><small>Samanta G., no Google</small></div>
+   <div class="av" data-entra="sobe"><div class="e">★★★★★</div><p>“Gostei muito do serviço! Profissionais atenciosos, organizados e com ótimo acabamento. Serviço muito bem feito, pontuais e caprichosos. O box ficou perfeito. Recomendo!”</p><small>Fernando M., no Google</small></div>
+   <div class="av"><div class="e">★★★★★</div><p>“Excelente atendimento, preço e qualidade”</p><small>Ayrton O., no Google</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="w">
+  <div class="cab"><span class="rot">Peça seu orçamento</span><h2>Monte o pedido em 10 segundos</h2><p>Marque o que você precisa. A mensagem já vai pronta para o WhatsApp.</p></div>
+  <form data-pedido="5514998988028" data-oi="Oi, Visual Vidros! Vim pelo site e quero" data-verbo="pedir" data-vazio="um orçamento" data-fim="Pode me passar um orçamento?">
+   <fieldset><legend>O que você precisa?</legend>
+    <label><input type="checkbox" value="fechamento de sacada">Fechamento de sacada</label>
+    <label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+    <label><input type="checkbox" value="cobertura de vidro">Cobertura de vidro</label>
+    <label><input type="checkbox" value="portas de vidro">Portas e fechamentos de vidro</label>
+    <label><input type="checkbox" value="fachada ou vitrine de vidro">Fachada ou vitrine</label>
+   </fieldset>
+   <label for="det">Bairro e o que precisa</label>
+   <input id="det" type="text" maxlength="160" placeholder="Ex.: Jardim Cruzeiro do Sul, box de 1,20 m">
+   <p data-msg aria-live="polite">Oi, Visual Vidros! Vim pelo site e quero um orçamento. Pode me passar um orçamento?</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5514998988028" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv">
+ <div class="w">
+  <div class="cab"><span class="rot">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+  <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp: monte o pedido aqui no site ou mande uma mensagem direta com o que precisa e, se puder, uma foto do local.</p></details>
+  <details><summary>Onde vocês atendem?</summary><p>A Visual Vidros fica em Bauru, no Jardim Cruzeiro do Sul. Para saber se atendem o seu endereço, pergunte no WhatsApp.</p></details>
+  <details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Pergunte no WhatsApp para receber o orçamento.</p></details>
+  <details><summary>Vocês medem no local?</summary><p>Clientes contam nas avaliações que a equipe foi até a casa medir o vidro. Combine os detalhes da medição no WhatsApp.</p></details>
+  <details><summary>Qual o horário de atendimento?</summary><p>Segunda a sexta, das 8h às 12h e das 13h30 às 17h30. Sábado e domingo fechado.</p></details>
+ </div>
+</section>
+
+<section class="hor">
+ <div class="w">
+  <div>
+   <div class="cab" style="margin-bottom:20px"><span class="rot">Horário</span><h2>Quando falar com a gente</h2></div>
+   <ul>
+    <li><b>Segunda a sexta</b><span>8h às 12h · 13h30 às 17h30</span></li>
+    <li><b>Sábado</b><span>Fechado</span></li>
+    <li><b>Domingo</b><span>Fechado</span></li>
+   </ul>
+  </div>
+  <div>
+   <div class="cab" style="margin-bottom:20px"><span class="rot">Onde fica</span><h2>Endereço</h2></div>
+   <p class="end">R. Dr. José Ranieri, 3-17<br>Jardim Cruzeiro do Sul, Bauru - SP<br>CEP 17030-370<small>WhatsApp: (14) 99898-8028</small></p>
+   <p style="margin-top:22px"><a class="btn" data-btn style="background:var(--cobalto);border-color:var(--cobalto);color:#fff" href="https://wa.me/5514998988028?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+  </div>
+ </div>
+</section>
+
+<footer><div class="w"><b>Visual Vidros Bauru</b> · Vidraçaria em Bauru - SP · (14) 99898-8028</div></footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="https://wa.me/5514998988028?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
